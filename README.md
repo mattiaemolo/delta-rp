@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="Delta — FiveM Roleplay Site and Staff Review Bot banner" width="100%">
-</p>
-
 # Delta — FiveM Roleplay Site and Staff Review Bot
 
 Community site and staff review bot for an Italian FiveM roleplay server.
@@ -30,10 +26,6 @@ Private data such as ban lists, logs and configuration files is not part of this
 
 - Languages: JavaScript, PHP, HTML, CSS
 - Tools: discord.js 14, Express 5, MySQL, PHP, Discord OAuth2, IMAP
-
-## Previews
-
-![Delta preview](previews/cover.webp)
 
 ## Notes
 
